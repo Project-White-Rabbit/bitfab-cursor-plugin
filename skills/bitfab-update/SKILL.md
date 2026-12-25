@@ -73,7 +73,7 @@ Read `$ARGUMENTS` first. If its first token is exactly one of the mode names bel
 
    If there are **no lines** inside `<bitfab-sdk-status>`, the programmatic check found no SDK, but don't stop yet, run step 2 first. After that step, distinguish two cases:
 
-   - **No SDK anywhere** (no lines AND step 2 found no imports): the project isn't instrumented yet. Tell the user the Bitfab SDK isn't installed and suggest running `/bitfab-setup` to instrument the project. Stop.
+   - **No SDK anywhere** (no lines AND step 2 found no imports): the project isn't instrumented yet. Tell the user the Bitfab SDK isn't installed and offer to instrument the project by following https://docs.bitfab.ai/setup.md. Stop.
    - **SDKs present and current** (every entry has `updateAvailable: false` AND step 2 finds no extras): tell the user their SDKs are up to date and stop.
 2. The programmatic detection is regex-based and only knows the workspace formats we hand-coded (pnpm/npm/yarn workspaces, uv workspaces, go.work). It can miss unusual monorepo layouts, vendored SDKs, or projects using package managers we don't parse. **Always run this verification** before offering updates.
 

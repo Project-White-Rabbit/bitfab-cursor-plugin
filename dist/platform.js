@@ -1,7 +1,6 @@
 export const platform = {
     authPath: "cursor",
-    loginHint: "/bitfab-setup login",
-    setupHint: "/bitfab-setup",
+    loginHint: "npx bitfab login",
     updateHint: "/bitfab-update",
     repo: "Project-White-Rabbit/bitfab-cursor-plugin",
     remotePackageJsonPath: "package.json",
